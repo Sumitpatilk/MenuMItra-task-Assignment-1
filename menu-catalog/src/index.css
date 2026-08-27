@@ -1,0 +1,8 @@
+/* Global baseline — App.css owns all design tokens */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
